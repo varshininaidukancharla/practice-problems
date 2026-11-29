@@ -1,4 +1,4 @@
-# 1 to n Without Loops
+# 1 to n Without Loop
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Basic-red)
 
@@ -23,25 +23,22 @@ Output: 1 2 3 4 5 6 7 8 9 10
 Explanation: We have to print numbers from 1 to 10.
 ```
 
- **Constraints:** 
-1 ≤ n ≤ 1000
-
 ## Solution
 
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-08-17T17:37:59.832Z  
+**Submitted:** 2026-11-29T15:46:52.938Z  
 
 ```java
 class Solution {
-    public static void printTillN(int n) {
-        if (n == 0) {
+    public void printTillN(int n) {
+        // code here
+        if(n==0){
             return;
         }
-
-        printTillN(n - 1);
-        System.out.print(n + " ");
+        printTillN(n-1);
+        System.out.print(n+" ");
     }
 }
 ```
