@@ -5,11 +5,13 @@ class Solution {
             if(nums[i]==1){
                 count++;
                 maxi=Math.max(count,maxi);
+    
             }
             
             else{
-                count=0;
+            count=0;
             }
+        
         }
 
         return maxi;
