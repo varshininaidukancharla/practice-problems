@@ -1,10 +1,10 @@
 class Solution {
-    public static void printTillN(int n) {
-        if (n == 0) {
+    public void printTillN(int n) {
+        // code here
+        if(n==0){
             return;
         }
-
-        printTillN(n - 1);
-        System.out.print(n + " ");
+        printTillN(n-1);
+        System.out.print(n+" ");
     }
 }
