@@ -8,6 +8,8 @@ Given a binary array `nums`, return  *the maximum number of consecutive* `1` *'s
 
  
 
+Original
+Java
  **Example 1:** 
 
 ```
@@ -35,9 +37,9 @@ Output: 2
 ## Solution
 
 **Language:** Java  
-**Runtime:** 3 ms (beats 59.22%)  
-**Memory:** 52.8 MB (beats 10.47%)  
-**Submitted:** 2026-08-15T04:52:44.821Z  
+**Runtime:** 3 ms (beats 60.76%)  
+**Memory:** 52 MB (beats 64.82%)  
+**Submitted:** 2026-11-29T04:04:20.761Z  
 
 ```java
 class Solution {
@@ -47,11 +49,13 @@ class Solution {
             if(nums[i]==1){
                 count++;
                 maxi=Math.max(count,maxi);
+    
             }
             
             else{
-                count=0;
+            count=0;
             }
+        
         }
 
         return maxi;
