@@ -4,8 +4,7 @@
 
 ## Problem
 
-Given an integer array  **arr[]**  and an integer  **k**, find and return the  **kth smallest**  element in the given array.
- **Note:**  The kth smallest element is determined based on the sorted order of the array.
+Given an integer array  **arr[]**  and an integer  **k**, find and return the kth smallest element in the given array.
 
  **Examples :** 
 
@@ -26,15 +25,15 @@ Explanation: 3rd smallest element in the given array is 7.
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-07-16T06:16:03.787Z  
+**Submitted:** 2026-12-03T05:44:24.810Z  
 
 ```java
 class Solution {
     public int kthSmallest(int[] arr, int k) {
-        // Code here
+        // Code here;        
+        int n=arr.length;
         Arrays.sort(arr);
         return arr[k-1];
-        
     }
 }
 
