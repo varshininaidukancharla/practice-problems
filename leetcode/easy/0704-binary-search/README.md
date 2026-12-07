@@ -10,6 +10,8 @@ You must write an algorithm with `O(log n)` runtime complexity.
 
  
 
+Original
+Java
  **Example 1:** 
 
 ```
@@ -41,26 +43,25 @@ Explanation: 2 does not exist in nums so return -1
 
 **Language:** Java  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 47.8 MB (beats 96.35%)  
-**Submitted:** 2026-09-01T11:13:33.413Z  
+**Memory:** 47.9 MB (beats 57.90%)  
+**Submitted:** 2026-12-07T05:08:51.331Z  
 
 ```java
 class Solution {
     public int search(int[] nums, int target) {
-        int n= nums.length;
-        int l=0;
-        int h=nums.length-1;
-        
-        while(l<=h){
-            int mid=l+(h-l)/2;
-            if(nums[mid]== target){
+        int low=0;
+        int n=nums.length;
+        int high=n-1;
+        while(low<=high){
+            int mid=(low+high)/2;
+            if(nums[mid]==target){
                 return mid;
             }
-            if(nums[mid]<target){
-                l=mid+1;
+            else if(nums[mid]>target){
+                high=mid-1;
             }
             else{
-                h=mid-1;
+                low=mid+1;
             }
         }
         return -1;
