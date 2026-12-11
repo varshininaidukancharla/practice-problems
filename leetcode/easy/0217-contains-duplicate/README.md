@@ -8,6 +8,8 @@ Given an integer array `nums`, return `true` if any value appears  **at least tw
 
  
 
+Original
+Java
  **Example 1:** 
 
  **Input:**  nums = [1,2,3,1]
@@ -44,19 +46,19 @@ All elements are distinct.
 ## Solution
 
 **Language:** Java  
-**Runtime:** 18 ms (beats 50.47%)  
-**Memory:** 108.3 MB (beats 14.13%)  
-**Submitted:** 2026-07-17T05:21:19.649Z  
+**Runtime:** 18 ms (beats 78.66%)  
+**Memory:** 107.9 MB (beats 35.89%)  
+**Submitted:** 2026-12-11T03:06:23.309Z  
 
 ```java
 class Solution {
     public boolean containsDuplicate(int[] nums) {
         HashSet<Integer> set = new HashSet<>();
-        for(int num:nums){
-            if(set.contains(num)){
+        for(int n:nums){
+            if(set.contains(n)){
                 return true;
             }
-            set.add(num);
+            set.add(n);
         }
         return false;
     }
